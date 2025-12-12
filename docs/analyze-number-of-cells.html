@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Analyze Number of Cells | CG</title>
+<meta name="author" content="Brett M. Rice">
+<meta name="description" content="The statistical power of a cytogenetic study depends entirely on the sample size - the number of cells examined. Because analyzing chromosomes is labor-intensive, laboratories must balance...">
+<meta name="generator" content="bookdown 0.45 with bs4_book()">
+<meta property="og:title" content="Analyze Number of Cells | CG">
+<meta property="og:type" content="book">
+<meta property="og:description" content="The statistical power of a cytogenetic study depends entirely on the sample size - the number of cells examined. Because analyzing chromosomes is labor-intensive, laboratories must balance...">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Analyze Number of Cells | CG">
+<meta name="twitter:description" content="The statistical power of a cytogenetic study depends entirely on the sample size - the number of cells examined. Because analyzing chromosomes is labor-intensive, laboratories must balance...">
+<!-- JS --><script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" crossorigin="anonymous"></script><script src="https://kit.fontawesome.com/6ecbd6c532.js" crossorigin="anonymous"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet">
+<script src="libs/bootstrap-4.6.0/bootstrap.bundle.min.js"></script><script src="libs/bs3compat-0.9.0/transition.js"></script><script src="libs/bs3compat-0.9.0/tabs.js"></script><script src="libs/bs3compat-0.9.0/bs3compat.js"></script><link href="libs/bs4_book-1.0.0/bs4_book.css" rel="stylesheet">
+<script src="libs/bs4_book-1.0.0/bs4_book.js"></script><link rel="icon" type="image/png" href="imgs/favicon.png">
+<meta name="google-adsense-account" content="ca-pub-1344282930858290">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JERRQQFPF4"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-JERRQQFPF4');
+    </script><script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" crossorigin="anonymous"></script><!-- CSS --><style type="text/css">
+    
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  </style>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="toc.css">
+</head>
+<body data-spy="scroll" data-target="#toc">
+
+<div class="container-fluid">
+<div class="row">
+  <header class="col-sm-12 col-lg-3 sidebar sidebar-book"><a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+
+    <div class="d-flex align-items-start justify-content-between">
+      <h1>
+        <a href="index.html" title="">Cytogenetics</a>
+      </h1>
+      <button class="btn btn-outline-primary d-lg-none ml-2 mt-1" type="button" data-toggle="collapse" data-target="#main-nav" aria-expanded="true" aria-controls="main-nav"><i class="fas fa-bars"></i><span class="sr-only">Show table of contents</span></button>
+    </div>
+
+    <div id="main-nav" class="collapse-lg">
+      <form role="search">
+        <input id="search" class="form-control" type="search" placeholder="Search" aria-label="Search">
+</form>
+
+      <nav aria-label="Table of contents"><h2>Table of contents</h2>
+        <ul class="book-toc list-unstyled">
+<li><a class="" href="index.html">About</a></li>
+<li><a class="" href="content-areas.html">Content Areas</a></li>
+<li><a class="" href="author.html">Author</a></li>
+<li><a class="" href="ascp-boc.html">ASCP BOC</a></li>
+<li><a class="" href="reading-list.html">Reading List</a></li>
+<li class="book-part">Specimen Preparation, Culture, &amp; Harvest</li>
+<li><a class="" href="specimen-preparation.html">Specimen Preparation</a></li>
+<li><a class="" href="collection-transport.html">Collection &amp; Transport</a></li>
+<li><a class="" href="specimen-requirements-1.html">Specimen Requirements</a></li>
+<li><a class="" href="quality-factors-1.html">Quality Factors</a></li>
+<li><a class="" href="compromised-or-unacceptable.html">Compromised or Unacceptable</a></li>
+<li><a class="" href="multiple-tests.html">Multiple Tests</a></li>
+<li><a class="" href="specimen-test-requests-1.html">Specimen &amp; Test Requests</a></li>
+<li><a class="" href="verify-phi-test-orders.html">Verify PHI &amp; Test Orders</a></li>
+<li><a class="" href="assign-test-priority.html">Assign Test Priority</a></li>
+<li><a class="" href="specimen-culture.html">Specimen Culture</a></li>
+<li><a class="" href="select-culture-systems.html">Select Culture Systems</a></li>
+<li><a class="" href="prepare-specimens-1.html">Prepare Specimens</a></li>
+<li><a class="" href="optimal-culture-systems.html">Optimal Culture Systems</a></li>
+<li><a class="" href="determine-number-of-cultures-1.html">Determine Number of Cultures</a></li>
+<li><a class="" href="label-cultures-1.html">Label Cultures</a></li>
+<li><a class="" href="prepare-media-1.html">Prepare Media</a></li>
+<li><a class="" href="aseptic-culture-technique-1.html">Aseptic Culture Technique</a></li>
+<li><a class="" href="prevent-microbial-contamination-1.html">Prevent Microbial Contamination</a></li>
+<li><a class="" href="prevent-cross-contamination.html">Prevent Cross-Contamination</a></li>
+<li><a class="" href="monitor-document-cell-growth-1.html">Monitor &amp; Document Cell Growth</a></li>
+<li><a class="" href="detect-identify-control-contamination-1.html">Detect, Identify, &amp; Control Contamination</a></li>
+<li><a class="" href="culture-maintenance-1.html">Culture Maintenance</a></li>
+<li><a class="" href="evaluatesubculture-monolayer-cells-1.html">Evaluate/Subculture Monolayer Cells</a></li>
+<li><a class="" href="assess-cultures-for-harvest-1.html">Assess Cultures for Harvest</a></li>
+<li><a class="" href="investigate-document-culture-failures-1.html">Investigate &amp; Document Culture Failures</a></li>
+<li><a class="" href="culture-harvest.html">Culture Harvest</a></li>
+<li><a class="" href="select-harvest-techniques-1.html">Select Harvest Techniques</a></li>
+<li><a class="" href="culture-harvest-1.html">Culture Harvest</a></li>
+<li><a class="" href="chromosome-elongation-techniques-1.html">Chromosome Elongation Techniques</a></li>
+<li><a class="" href="select-prepare-use-reagents-1.html">Select, Prepare, &amp; Use Reagents</a></li>
+<li><a class="" href="store-fixed-cell-pellets-1.html">Store Fixed-Cell Pellets</a></li>
+<li><a class="" href="prepare-slides-1.html">Prepare Slides</a></li>
+<li><a class="" href="ambient-conditions-1.html">Ambient Conditions</a></li>
+<li><a class="" href="slide-quality.html">Slide Quality</a></li>
+<li><a class="" href="evaluate-harvest-1.html">Evaluate Harvest</a></li>
+<li><a class="" href="troubleshoot.html">Troubleshoot</a></li>
+<li><a class="" href="chromosome-banding-staining-techniques.html">Chromosome Banding &amp; Staining Techniques</a></li>
+<li><a class="" href="g-banding.html">G-banding</a></li>
+<li><a class="" href="evaluate-troubleshoot.html">Evaluate &amp; Troubleshoot</a></li>
+<li class="book-part">Molecular Cytogenetic Testing</li>
+<li><a class="" href="prepare-fish-slides.html">Prepare FISH Slides</a></li>
+<li><a class="" href="specimen-quality.html">Specimen Quality</a></li>
+<li><a class="" href="analysis-type.html">Analysis Type</a></li>
+<li><a class="" href="probe-strategy.html">Probe Strategy</a></li>
+<li><a class="" href="processing.html">Processing</a></li>
+<li><a class="" href="denaturation.html">Denaturation</a></li>
+<li><a class="" href="hybridization.html">Hybridization</a></li>
+<li><a class="" href="postwash.html">Postwash</a></li>
+<li><a class="" href="counterstain.html">Counterstain</a></li>
+<li><a class="" href="plasma-cell-enrichment.html">Plasma Cell Enrichment</a></li>
+<li><a class="" href="ffpe-tissue-sections.html">FFPE Tissue Sections</a></li>
+<li><a class="" href="analyze-fish-slides.html">Analyze FISH Slides</a></li>
+<li><a class="" href="score-signal-patterns.html">Score &amp; Signal Patterns</a></li>
+<li><a class="" href="capture-cell-images.html">Capture Cell Images</a></li>
+<li><a class="" href="iscn-nomenclature.html">ISCN Nomenclature</a></li>
+<li><a class="" href="troubleshoot-processing.html">Troubleshoot Processing</a></li>
+<li><a class="" href="fish-quality-control.html">FISH Quality Control</a></li>
+<li><a class="" href="validate-reference-ranges.html">Validate &amp; Reference Ranges</a></li>
+<li><a class="" href="positive-negative-controls.html">Positive &amp; Negative Controls</a></li>
+<li><a class="" href="microarray.html">Microarray</a></li>
+<li><a class="" href="theory-limitations-1.html">Theory &amp; Limitations</a></li>
+<li><a class="" href="evaluate-confirm-results-1.html">Evaluate &amp; Confirm Results</a></li>
+<li class="book-part">Chromosome Analysis &amp; Imaging</li>
+<li><a class="" href="microscope-imaging-equipment.html">Microscope &amp; Imaging Equipment</a></li>
+<li><a class="" href="microscope-1.html">Microscope</a></li>
+<li><a class="" href="types.html">Types</a></li>
+<li><a class="" href="components-functions-1.html">Components &amp; Functions</a></li>
+<li><a class="" href="achieve-optimal-resolution-1.html">Achieve Optimal Resolution</a></li>
+<li><a class="" href="maintenance-troubleshooting-1.html">Maintenance &amp; Troubleshooting</a></li>
+<li><a class="" href="imaging-system-1.html">Imaging System</a></li>
+<li><a class="" href="capture-images-1.html">Capture Images</a></li>
+<li><a class="" href="enhance-images-1.html">Enhance Images</a></li>
+<li><a class="" href="maintenance-troubleshooting-3.html">Maintenance &amp; Troubleshooting</a></li>
+<li><a class="" href="selection-analysis-documentation.html">Selection, Analysis, &amp; Documentation</a></li>
+<li><a class="" href="select-analyze-suitable-metaphases-1.html">Select &amp; Analyze Suitable Metaphases</a></li>
+<li><a class="" href="select-count-analyze.html">Select, Count, &amp; Analyze</a></li>
+<li><a class="" href="previous-or-related-results.html">Previous or Related Results</a></li>
+<li><a class="active" href="analyze-number-of-cells.html">Analyze Number of Cells</a></li>
+<li><a class="" href="analyze-number-of-cultures.html">Analyze Number of Cultures</a></li>
+<li><a class="" href="document-analysis-1.html">Document Analysis</a></li>
+<li><a class="" href="troubleshoot-analysis-1.html">Troubleshoot Analysis</a></li>
+<li><a class="" href="prepare-accurate-karyograms-1.html">Prepare Accurate Karyograms</a></li>
+<li><a class="" href="select-representative-images-1.html">Select Representative Images</a></li>
+<li><a class="" href="arrange-chromosomes.html">Arrange Chromosomes</a></li>
+<li><a class="" href="number-of-karyograms.html">Number of Karyograms</a></li>
+<li><a class="" href="chromosome-abnormalities.html">Chromosome Abnormalities</a></li>
+<li><a class="" href="abnormalities.html">Abnormalities</a></li>
+<li><a class="" href="cultural-artifacts-instability-syndromes-normal-variants-1.html">Cultural Artifacts, Instability Syndromes, Normal Variants</a></li>
+<li><a class="" href="result-format.html">Result Format</a></li>
+<li><a class="" href="iscn.html">ISCN</a></li>
+<li><a class="" href="preliminary-results-1.html">Preliminary Results</a></li>
+<li><a class="" href="identification-karyogram-review.html">Identification &amp; Karyogram Review</a></li>
+<li><a class="" href="metaphase-chromosomes-1.html">Metaphase Chromosomes</a></li>
+<li><a class="" href="karyogram-1.html">Karyogram</a></li>
+<li><a class="" href="assess-band-resolution-1.html">Assess Band Resolution</a></li>
+<li><a class="" href="clinical-implications-1.html">Clinical Implications</a></li>
+<li class="book-part">Laboratory Operations</li>
+<li><a class="" href="laboratory-practice.html">Laboratory Practice</a></li>
+<li><a class="" href="label-specimens-1.html">Label Specimens</a></li>
+<li><a class="" href="prepare-label-store-reagents-1.html">Prepare, Label, &amp; Store Reagents</a></li>
+<li><a class="" href="operate-maintain-equipment.html">Operate &amp; Maintain Equipment</a></li>
+<li><a class="" href="monitor-supplies-chemicals.html">Monitor Supplies &amp; Chemicals</a></li>
+<li><a class="" href="retention-times.html">Retention Times</a></li>
+<li><a class="" href="laboratory-safety.html">Laboratory Safety</a></li>
+<li><a class="" href="biological-hazard.html">Biological Hazard</a></li>
+<li><a class="" href="chemical-hazard-plans-1.html">Chemical Hazard Plans</a></li>
+<li><a class="" href="fire-safety-1.html">Fire Safety</a></li>
+<li><a class="" href="disposal.html">Disposal</a></li>
+<li><a class="" href="ergonomics-1.html">Ergonomics</a></li>
+<li><a class="" href="laboratory-accidents-1.html">Laboratory Accidents</a></li>
+<li><a class="" href="safety-training-1.html">Safety Training</a></li>
+<li><a class="" href="quality-management-cqi.html">Quality Management &amp; CQI</a></li>
+<li><a class="" href="reagent-performance-sterility.html">Reagent Performance &amp; Sterility</a></li>
+<li><a class="" href="culture-or-probe-failures.html">Culture or Probe Failures</a></li>
+<li><a class="" href="record-quality-indicators.html">Record Quality Indicators</a></li>
+<li><a class="" href="proficiency-testing.html">Proficiency Testing</a></li>
+<li><a class="" href="accreditation-inspections-1.html">Accreditation Inspections</a></li>
+<li><a class="" href="training-competency-1.html">Training &amp; Competency</a></li>
+<li><a class="" href="professional-standards.html">Professional Standards</a></li>
+<li><a class="" href="patient-confidentiality.html">Patient Confidentiality</a></li>
+<li><a class="" href="professional-ethics-standards-1.html">Professional Ethics &amp; Standards</a></li>
+</ul>
+
+        <div class="book-extra" style="display:none;">
+          <p><a id="book-repo" href="https://github.com/brettmrice/Clinical-Cytogenetics/blob">View book source <i class="fab fa-github"></i></a></p>
+        </div>
+      </nav>
+</div>
+  </header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><div id="analyze-number-of-cells" class="section level1 unnumbered">
+<h1>Analyze Number of Cells<a class="anchor" aria-label="anchor" href="#analyze-number-of-cells"><i class="fas fa-link"></i></a>
+</h1>
+<p>The statistical power of a cytogenetic study depends entirely on the sample size - the number of cells examined. Because analyzing chromosomes is labor-intensive, laboratories must balance diagnostic confidence with practical efficiency. The number of cells scored (counted) and analyzed (karyotyped) is dictated by guidelines from the American College of Medical Genetics (ACMG) and the specific clinical indication</p>
+<div id="routine-constitutional-analysis-bloodamnio" class="section level2 unnumbered">
+<h2>
+<strong>Routine Constitutional Analysis (Blood/Amnio)</strong><a class="anchor" aria-label="anchor" href="#routine-constitutional-analysis-bloodamnio"><i class="fas fa-link"></i></a>
+</h2>
+<p>For congenital diagnosis (e.g., Down syndrome, Infertility), the goal is to define the patient’s constitutional karyotype. Since every cell in the body theoretically shares the same genetics, a smaller number of cells is usually sufficient</p>
+<ul>
+<li>
+<strong>Standard Protocol</strong>
+<ul>
+<li>
+<strong>Count:</strong> 20 cells</li>
+<li>
+<strong>Analyze (Karyotype):</strong> 5 cells</li>
+</ul>
+</li>
+<li>
+<strong>Rationale:</strong> Detecting a uniform (non-mosaic) abnormality like Trisomy 21 is statistically virtually guaranteed within 20 cells. Analyzing 5 cells band-for-band ensures that structural rearrangements (like a balanced translocation) are not missed due to a single bad spread</li>
+</ul>
+</div>
+<div id="routine-oncology-analysis-bone-marrowleukemia" class="section level2 unnumbered">
+<h2>
+<strong>Routine Oncology Analysis (Bone Marrow/Leukemia)</strong><a class="anchor" aria-label="anchor" href="#routine-oncology-analysis-bone-marrowleukemia"><i class="fas fa-link"></i></a>
+</h2>
+<p>In cancer, the patient is a <strong>Mosaic</strong> by definition: they have a population of normal host cells and a population of tumor cells (the clone). The goal is to detect the abnormal clone, which might be small</p>
+<ul>
+<li>
+<strong>Standard Protocol</strong>
+<ul>
+<li>
+<strong>Count:</strong> 20 cells</li>
+<li>
+<strong>Analyze (Karyotype):</strong> 20 cells</li>
+</ul>
+</li>
+<li>
+<strong>Why Analyze All 20?:</strong> In leukemia, structural changes can be subtle. Counting alone (just checking for 46 chromosomes) would miss a balanced translocation like t(9;22) or t(15;17). Therefore, <em>every</em> cell counted in an oncology case is typically fully analyzed for structural defects</li>
+</ul>
+</div>
+<div id="mosaicism-workup-the-extended-count" class="section level2 unnumbered">
+<h2>
+<strong>Mosaicism Workup (The Extended Count)</strong><a class="anchor" aria-label="anchor" href="#mosaicism-workup-the-extended-count"><i class="fas fa-link"></i></a>
+</h2>
+<p>If mosaicism is suspected (either clinically or because a single abnormal cell was found during the routine count), the sample size must be increased to rule out artifact</p>
+<ul>
+<li>
+<strong>Scenario:</strong> During a routine 20-cell count, 1 cell is found with Trisomy 8 (+8). Is this a clone or a random error?</li>
+<li>
+<strong>Protocol:</strong> Extend the count to <strong>30 or 50 cells</strong>
+</li>
+<li>
+<strong>Statistical Power</strong>
+<ul>
+<li>Counting <strong>20 cells:</strong> can rule out mosaicism of <strong>14%</strong> or higher with 95% confidence. (Meaning, if you see 20 normal cells, you are 95% sure the patient doesn’t have a clone larger than 14%)</li>
+<li>Counting <strong>30 cells:</strong> rules out <strong>10%</strong> mosaicism</li>
+<li>Counting <strong>50 cells:</strong> rules out <strong>6%</strong> mosaicism</li>
+</ul>
+</li>
+<li>
+<strong>Diagnosis:</strong> If a second +8 cell is found during the extension, the “2-cell rule” for clonality is met, and the patient is diagnosed with mosaic Trisomy 8. If no other cells are found, the single cell is reported as a probable cultural artifact (pseudomosaicism)</li>
+</ul>
+</div>
+<div id="single-colony-vs.-multiple-colony-amniocytes" class="section level2 unnumbered">
+<h2>
+<strong>Single-Colony vs. Multiple-Colony (Amniocytes)</strong><a class="anchor" aria-label="anchor" href="#single-colony-vs.-multiple-colony-amniocytes"><i class="fas fa-link"></i></a>
+</h2>
+<p>For amniotic fluid cultures (which grow in colonies), analysis must prove that an abnormality is present in the fetus, not just an artifact arising in one culture dish (<em>in vitro</em> error)</p>
+<ul>
+<li>
+<strong>The Rule:</strong> Cells must be selected from <strong>multiple independent colonies</strong> (usually at least 2 or 3 different culture vessels)</li>
+<li>
+<strong>Rationale</strong>
+<ul>
+<li>
+<strong>True Mosaicism:</strong> Present in multiple colonies/dishes. Indicates the fetus is mosaic</li>
+<li>
+<strong>Pseudomosaicism:</strong> All abnormal cells are confined to a <em>single</em> colony. This indicates the mutation happened in the lab dish during culture growth, not in the baby. This result is generally considered artifactual and clinically insignificant</li>
+</ul>
+</li>
+</ul>
+</div>
+<div id="abbreviated-analysis-follow-up" class="section level2 unnumbered">
+<h2>
+<strong>Abbreviated Analysis (Follow-Up)</strong><a class="anchor" aria-label="anchor" href="#abbreviated-analysis-follow-up"><i class="fas fa-link"></i></a>
+</h2>
+<p>In known positive oncology cases (e.g., a known CML patient on therapy), fewer cells might be fully analyzed if the specific abnormality is easily identifiable</p>
+<ul>
+<li>
+<strong>Protocol:</strong> Count 20 cells. Karyotype only 2–5 cells to confirm it’s the same clone, but scan the rest for the specific known defect (e.g., Ph chromosome). However, most labs still default to full analysis to catch clonal evolution</li>
+</ul>
+</div>
+</div>
+<!-- Scoll to TOC element -->
+<script defer>
+  // adjust TOC scroll to selected element/topic
+  function scroll_to_element() {
+    header_height = document.getElementsByTagName('header')[0].offsetHeight/2;
+    toc_element_position = document.querySelector('.book-toc > li > a.active').offsetTop;
+    if(document.querySelector('.book-toc > li > a.active').offsetLeft == 0) {
+      toc_element_position1 = document.querySelector('.book-toc > li > a.active').offsetParent.offsetTop;
+      toc_element_position2 = document.querySelector('.book-toc > li > a.active').offsetParent.offsetHeight;
+      toc_element_position = toc_element_position1 + toc_element_position2;
+    }
+    document.getElementsByTagName('header')[0].scrollTo(0, toc_element_position - header_height, 'smooth');
+  }
+  window.onload = scroll_to_element();
+
+  // hide those labes that take up multiple lines
+  sections = [];
+  topics = [];
+  stickys = [];
+  function hide_label() {
+    // sections
+    document
+      .querySelectorAll('.book-toc > li')
+      .forEach(elem => {
+        window
+          .getComputedStyle(elem)
+          .textTransform === "uppercase"
+          &&
+          elem.classList
+          .contains('book-part')
+          ? sections.push(elem)
+          : '';
+      });
+
+    // topics
+    document
+      .querySelectorAll('.book-toc > li')
+      .forEach(elem => {
+        window
+          .getComputedStyle(elem)
+          .textTransform === "uppercase"
+          &&
+          !elem.classList
+          .contains('book-part')
+          ? topics.push(elem)
+          : '';
+      });
+
+    // stickys
+    document
+      .querySelectorAll('.book-toc > li')
+      .forEach(elem => {
+        window
+          .getComputedStyle(elem)
+          .textTransform === "uppercase"
+          &&
+        window
+          .getComputedStyle(elem)
+          .position === "sticky"
+          ? stickys.push(elem)
+          : '';
+      });
+  }
+  hide_label();
+  head = document.getElementsByTagName('header')[0];
+  head.addEventListener('scroll', () => {
+    // sections
+    count_sections = 0;
+    prev_sections_elem = '';
+    sections
+      .forEach((elem) => {
+      if(count_sections === 0) {
+        initial_y = elem.getBoundingClientRect().y + 20;
+        count_sections = 1;
+      } else {
+        if(elem.getBoundingClientRect().y < initial_y) {
+          prev_sections_elem.classList.add('hide_label');
+        } else {
+          prev_sections_elem.classList.remove('hide_label');
+        }
+      }
+      prev_sections_elem = elem;
+    });
+    // topics
+    count_topics = 0;
+    prev_topic_elem = '';
+    topics
+      .forEach((elem) => {
+      if(count_topics === 0) {
+        initial_y = elem.getBoundingClientRect().y + 20;
+        count_topics = 1;
+      } else {
+        if(elem.getBoundingClientRect().y < initial_y) {
+          prev_topic_elem.classList.add('hide_label');
+        } else {
+          prev_topic_elem.classList.remove('hide_label');
+        }
+      }
+      prev_topic_elem = elem;
+    });
+    // stickys
+    count_stickys = 0;
+    prev_sticky_elem = '';
+    sticky_height = '';
+    sticky_top = '';
+    stickys
+      .forEach((elem) => {
+        if(elem.classList.contains('book-part')) {
+          sticky_height = 
+            elem
+              .getBoundingClientRect().height;
+          sticky_top = 
+            window
+              .getComputedStyle(elem)
+              .top.replace('px','');
+        } else {
+          if(sticky_height === '') {
+            return;
+          } else {
+            elem.style.top = parseFloat(sticky_top) + sticky_height + 'px';
+          }
+        }
+      });
+    
+  });
+</script><div class="chapter-nav">
+<div class="prev"><a href="previous-or-related-results.html">Previous or Related Results</a></div>
+<div class="next"><a href="analyze-number-of-cultures.html">Analyze Number of Cultures</a></div>
+</div></main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
+    <nav id="toc" data-toggle="toc" aria-label="On this page"><h2>On this page</h2>
+      <ul class="nav navbar-nav">
+<li><a class="nav-link" href="#analyze-number-of-cells">Analyze Number of Cells</a></li>
+<li><a class="nav-link" href="#routine-constitutional-analysis-bloodamnio">Routine Constitutional Analysis (Blood/Amnio)</a></li>
+<li><a class="nav-link" href="#routine-oncology-analysis-bone-marrowleukemia">Routine Oncology Analysis (Bone Marrow/Leukemia)</a></li>
+<li><a class="nav-link" href="#mosaicism-workup-the-extended-count">Mosaicism Workup (The Extended Count)</a></li>
+<li><a class="nav-link" href="#single-colony-vs.-multiple-colony-amniocytes">Single-Colony vs. Multiple-Colony (Amniocytes)</a></li>
+<li><a class="nav-link" href="#abbreviated-analysis-follow-up">Abbreviated Analysis (Follow-Up)</a></li>
+</ul>
+
+      <div class="book-extra">
+        <ul class="list-unstyled">
+<li><a id="book-source" href="https://github.com/brettmrice/Clinical-Cytogenetics/blob/blob/main/Rmd/03-B-01-c.Rmd">View source <i class="fab fa-github"></i></a></li>
+          <li><a id="book-edit" href="https://github.com/brettmrice/Clinical-Cytogenetics/blob/edit/main/Rmd/03-B-01-c.Rmd">Edit this page <i class="fab fa-github"></i></a></li>
+        </ul>
+</div>
+    </nav>
+</div>
+
+</div>
+</div> <!-- .container -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script><script type="text/x-mathjax-config">const popovers = document.querySelectorAll('a.footnote-ref[data-toggle="popover"]');
+for (let popover of popovers) {
+  const div = document.createElement('div');
+  div.setAttribute('style', 'position: absolute; top: 0, left:0; width:0, height:0, overflow: hidden; visibility: hidden;');
+  div.innerHTML = popover.getAttribute('data-content');
+
+  var has_math = div.querySelector("span.math");
+  if (has_math) {
+    document.body.appendChild(div);
+    MathJax.Hub.Queue(["Typeset", MathJax.Hub, div]);
+    MathJax.Hub.Queue(function() {
+      popover.setAttribute('data-content', div.innerHTML);
+      document.body.removeChild(div);
+    })
+  }
+}
+</script>
+</body>
+</html>

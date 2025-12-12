@@ -1,0 +1,32 @@
+# Content Areas {-}
+
+Source: <a href="https://www.ascp.org/boc/explore-credentials/view-all-credentials/CG" target="_blank">ASCP BOC's</a> Technologist in Cytogenetics, CG(ASCP) and CG(ASCP<sup>i</sup>)
+
+Major content areas covered:
+
+## **Specimen Preparation, Culture, and Harvest** {-}
+
+*   [Specimen Preparation](specimen-preparation.html)
+*   [Specimen Culture](specimen-culture.html)
+*   [Culture Harvest](culture-harvest.html)
+*   [Chromosome Banding & Staining Techniques](chromosome-banding-staining-techniques.html)
+
+## **Molecular Cytogenetic Testing** {-}
+
+*   [Prepare FISH Slides](prepare-fish-slides.html)
+*   [Analyze FISH Slides](analyze-fish-slides.html)
+*   [FISH Quality Control](fish-quality-control.html)
+*   [Microarray](microarray.html)
+
+## **Chromosome Analysis and Imaging** {-}
+
+*   [Microscope & Imaging Equipment](microscope-imaging-equipment.html)
+*   [Selection, Analysis, & Documentation](selection-analysis-documentation.html)
+*   [Identification & Karyogram Review](identification-karyogram-review.html)
+
+## **Laboratory Operations** {-}
+
+*   [Laboratory Practice](laboratory-practice.html)
+*   [Laboratory Safety](laboratory-safety.html)
+*   [Quality Management & CQI](quality-management-cqi.html)
+*   [Professional Standards](professional-standards.html)

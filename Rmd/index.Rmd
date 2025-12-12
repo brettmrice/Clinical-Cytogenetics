@@ -1,0 +1,23 @@
+---
+title: "CG"
+author: "Brett M. Rice"
+date: "`r Sys.Date()`"
+site: bookdown::bookdown_site
+output: bookdown::bs4_book
+template: bs4_book.html
+documentclass: book
+description: |
+  Information intended to assist preparation for Cytogenetics content on ASCP BOC's Technologist in Cytogenetics certification exam
+biblio-style: apalike
+csl: "chicago-fullnote-bibliography.csl"
+---
+
+# About {-}
+
+Information intended to assist preparation for Cytogenetics content on <a href="https://www.ascp.org/boc/explore-credentials/view-all-credentials/CG" target="_blank">ASCP BOC's</a> Technologist in Cytogenetics, CG(ASCP) and CG(ASCP<sup>i</sup>), certification exam
+
+You are recommend to use this information as a supplement to the "Reading List" cited  by the <a href="https://www.ascp.org/boc/explore-credentials/view-all-credentials/CG" target="_blank">ASCP BOC</a> for the CG certification
+
+## Last Updated {-}
+
+Last edit pushed to this site was on `r Sys.Date()`
